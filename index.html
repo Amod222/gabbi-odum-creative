@@ -293,6 +293,58 @@ details.more p{color:var(--cocoa-soft);margin:0 0 14px}
   .top-card .meta{padding:16px}
 }
 
+/* ---------- results ---------- */
+.results-feature{
+  display:grid;grid-template-columns:1fr auto;gap:28px 56px;align-items:center;
+  background:var(--cocoa);color:var(--paper);border-radius:var(--radius);
+  padding:42px 44px;
+}
+.result-badge{
+  display:inline-block;border-radius:999px;padding:6px 16px;margin-bottom:16px;
+  font-size:.88rem;font-weight:600;letter-spacing:.04em;
+  background:var(--rose);color:#fff;
+}
+.result-badge.organic{background:var(--blush);color:var(--rose-deep)}
+.results-feature .where,.result-card .where{
+  display:block;font-size:.85rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--blue-deep);
+}
+.results-feature .where{color:var(--blue)}
+.results-feature h3{font-family:"Cormorant Garamond",serif;font-size:2.6rem;line-height:1.08;margin:8px 0 12px;font-weight:600}
+.results-feature p{margin:0;color:#e8d5c4;font-size:1.08rem;max-width:30rem}
+.result-metrics{display:flex;flex-wrap:wrap;gap:14px 36px}
+.result-metrics div b{font-family:"Cormorant Garamond",serif;font-size:2.4rem;line-height:1;display:block;color:var(--rose-deep)}
+.result-metrics div span{font-size:.92rem;color:var(--cocoa-soft)}
+.results-feature .result-metrics{flex-direction:column;gap:20px}
+.results-feature .result-metrics div b{color:#f0b9a6;font-size:2.7rem}
+.results-feature .result-metrics div span{color:#e8d5c4}
+.results-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.result-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 32px}
+.result-card h3{font-family:"Cormorant Garamond",serif;font-size:2rem;line-height:1.1;margin:8px 0 20px;font-weight:600}
+@media(max-width:760px){
+  .results-feature{grid-template-columns:1fr;padding:32px 26px}
+  .results-feature h3{font-size:2.1rem}
+  .results-feature .result-metrics{flex-direction:row;gap:14px 30px}
+  .results-grid{grid-template-columns:1fr}
+  .result-card{padding:26px 24px}
+}
+
+/* ---------- journal ---------- */
+.journal-note{
+  max-width:46rem;margin:0 auto;text-align:center;
+  background:var(--paper-2);border:1.5px dashed var(--gold);
+  border-radius:34px;padding:52px 44px 44px;
+}
+.journal-note .hand{font-size:1.9rem;color:var(--rose-deep);display:inline-block;transform:rotate(-2deg)}
+.journal-note p{color:var(--cocoa-soft);font-size:1.14rem;line-height:1.65;margin:16px 0 0}
+.journal-note .signoff{font-family:"Caveat",cursive;font-size:1.7rem;color:var(--cocoa);margin-top:22px}
+.journal-topics{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:26px}
+.journal-topics span{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:6px 16px;font-size:.92rem;font-weight:500;color:var(--cocoa-soft);
+}
+@media(max-width:640px){.journal-note{padding:40px 24px 34px}}
+
 /* ---------- brands ---------- */
 .brands{background:var(--paper-2);border-block:1px solid var(--line);margin-top:84px;padding:70px 0}
 .brand-names{
@@ -357,6 +409,8 @@ button.zoom{border:0;padding:0;background:none;display:block;width:100%;cursor:z
 .contact-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .btn-light{background:var(--paper);border-color:var(--paper);color:var(--cocoa)}
 .btn-light:hover{background:var(--blush)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:var(--cocoa)}
+.btn-gold:hover{background:#dcb26a}
 .btn-outline-light{background:transparent;border-color:var(--paper);color:var(--paper)}
 .btn-outline-light:hover{background:rgba(253,246,238,.14)}
 .copy-note{min-height:1.6em;margin-top:16px;font-size:.95rem;color:#f0b9a6}
@@ -390,7 +444,9 @@ dialog#lightbox .close{
       <a href="#about" class="hide-sm">About</a>
       <a href="#parks">Parks</a>
       <a href="#work" class="hide-sm">Work</a>
+      <a href="#results">Results</a>
       <a href="#family" class="hide-sm">Family</a>
+      <a href="#journal">Journal</a>
       <a href="#follow" class="hide-sm">Follow</a>
       <a href="#contact" class="cta">Work with me</a>
     </div>
@@ -667,6 +723,52 @@ dialog#lightbox .close{
     </div>
   </section>
 
+  <!-- Results -->
+  <section class="chapter" id="results">
+    <div class="wrap">
+      <div class="chapter-head reveal">
+        <span class="chapter-no">a closer look</span>
+        <h2>Recent <em>results</em></h2>
+        <p>Here is what my recent Instagram posts actually did, straight from Instagram Insights on December 9, 2026.</p>
+      </div>
+
+      <div class="results-feature reveal">
+        <div>
+          <span class="result-badge">✿ Brand collaboration</span>
+          <span class="where">Instagram · December 2 · Top by engagement</span>
+          <h3>Cider x Harry Potter unboxing</h3>
+          <p>My strongest recent post by engagement, and it is a brand collaboration. It earned more interactions than anything else I posted.</p>
+        </div>
+        <div class="result-metrics">
+          <div><b>30.5K</b><span>views</span></div>
+          <div><b>3.6K</b><span>interactions</span></div>
+          <div><b>11.8%</b><span>engagement rate</span></div>
+        </div>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-card reveal">
+          <span class="result-badge organic">Organic post</span>
+          <span class="where">Instagram · November 24 · Top by views</span>
+          <h3>The kitchen video</h3>
+          <div class="result-metrics">
+            <div><b>42.8K</b><span>views</span></div>
+            <div><b>2.6K</b><span>interactions</span></div>
+          </div>
+        </div>
+        <div class="result-card reveal">
+          <span class="result-badge organic">Organic post</span>
+          <span class="where">Instagram · December 6</span>
+          <h3>House walk-away</h3>
+          <div class="result-metrics">
+            <div><b>18.4K</b><span>views</span></div>
+            <div><b>1.2K</b><span>interactions</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Chapter 4 family -->
   <section class="chapter" id="family">
     <div class="wrap">
@@ -737,6 +839,24 @@ dialog#lightbox .close{
     </div>
   </section>
 
+  <!-- Journal -->
+  <section class="chapter" id="journal">
+    <div class="wrap">
+      <div class="chapter-head reveal" style="margin-inline:auto;text-align:center">
+        <span class="chapter-no">the journal</span>
+        <h2>Notes from <em>our life</em></h2>
+      </div>
+      <div class="journal-note reveal">
+        <span class="hand">a little note from me</span>
+        <p>Oh, I have so many stories I want to share with you! I am putting together a cozy little corner here for trip recaps, behind the scenes moments, and the sweet everyday bits that do not always make it into a video. Pull up a chair, friend. The first stories are on their way, and I cannot wait to share them with you.</p>
+        <div class="journal-topics" aria-label="What the journal will hold">
+          <span>Trip recaps</span><span>Behind the scenes</span><span>Little everyday moments</span>
+        </div>
+        <p class="signoff">love, Gabbi ✿</p>
+      </div>
+    </div>
+  </section>
+
   <!-- Contact -->
   <section class="contact" id="contact">
     <div class="wrap">
@@ -746,6 +866,7 @@ dialog#lightbox .close{
         <p>Brand collaborations, park and event coverage, UGC video, and brand photography. Tell me about your idea. I will bring the same warmth my audience already trusts.</p>
         <div class="contact-actions">
           <a class="btn btn-light" href="mailto:gabbiodumcollabs@gmail.com?subject=Collaboration%20with%20Gabbi%20Odum">Email Gabbi</a>
+          <a class="btn btn-gold" href="https://drive.google.com/file/d/1hzlTzgNyeZ6kBcg-3uncEuXIX6uhionF/view?usp=drivesdk" target="_blank" rel="noopener">Download my media kit ↓</a>
           <button class="btn btn-outline-light" type="button" id="copy-email">Copy email address</button>
         </div>
         <div class="copy-note" id="copy-note" role="status" aria-live="polite"></div>
