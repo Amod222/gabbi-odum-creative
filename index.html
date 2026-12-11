@@ -227,7 +227,7 @@ h1{
 }
 .stats-socials a:hover{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
 .stats-socials svg{width:19px;height:19px;display:block}
-.stats-note{font-size:.92rem;color:var(--cocoa-soft);margin:0}
+.stats-note{font-size:.92rem;color:var(--cocoa-soft);margin:0;max-width:38rem}
 /* Desktop stats compression (mobile rules below are unchanged) */
 @media(min-width:861px){
   .stats{padding:48px 0 40px}
@@ -309,14 +309,22 @@ a.work-card:hover{border-color:var(--rose);box-shadow:0 16px 36px rgba(70,39,43,
 }
 
 /* ---------- brands strip (home) ---------- */
-.brand-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0 44px;border-top:1px solid var(--line)}
+.brand-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:0 44px;border-top:1px solid var(--line)}
 .brand-strip div{
-  display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center;gap:6px 10px;
+  flex:1 1 260px;max-width:348px;
   padding:15px 2px;border-bottom:1px solid var(--line);font-weight:600;font-size:1.05rem;
 }
-.brands-fine{margin:18px 0 0;font-size:.88rem;color:var(--cocoa-soft)}
-@media(max-width:880px){.brand-strip{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.brand-strip{grid-template-columns:1fr}}
+.brands-all{
+  margin:20px auto 0;max-width:880px;text-align:center;
+  font-size:.92rem;line-height:1.65;color:var(--cocoa-soft);
+}
+.brands-fine{margin:14px auto 0;max-width:760px;text-align:center;font-size:.88rem;color:var(--cocoa-soft)}
+@media(max-width:768px){
+  .brand-strip{gap:0 20px}
+  .brand-strip div{flex-basis:calc(50% - 10px);max-width:none;padding:11px 2px}
+  .brands-all{margin-top:16px;font-size:.9rem;line-height:1.6}
+}
 
 /* ---------- services preview + tab ---------- */
 .chip-row{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
@@ -477,7 +485,6 @@ dialog#lightbox .close{
   .create-item p,.work-card p,.service-list span,.featured-row p{font-size:1rem}
   .kind{font-size:.9rem}
   .work-grid.four{grid-auto-rows:auto}
-  .brand-strip{grid-template-columns:1fr}
   .footer-in{flex-direction:column;align-items:flex-start;gap:4px}
   .nav-in{gap:6px 10px}
   .brand{font-size:1.08rem}
@@ -577,7 +584,7 @@ dialog#lightbox .close{
         </article>
       </div>
       <div class="stats-row">
-        <p class="stats-note">Real numbers, pulled December 9, 2026.</p>
+        <p class="stats-note">Real numbers, pulled December 9, 2026. TikTok figures cover the last 28 days, Instagram figures cover the last 30 days.</p>
         <div class="stats-socials" aria-label="Follow me on social media">
           <a href="https://www.tiktok.com/@gabbiodum" target="_blank" rel="noopener" aria-label="Follow me on TikTok, @gabbiodum" title="TikTok @gabbiodum">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
@@ -670,6 +677,7 @@ dialog#lightbox .close{
         <div>LEGOLAND <span class="brand-label">Media</span></div>
         <div>SeaWorld <span class="brand-label">Media</span></div>
       </div>
+      <p class="brands-all">Adored Luxe • Bath &amp; Body Works • BaubleBar • Bee Balm • Blue Man Group • Char Charms • Cider • Coastal Hair • ColourPop • Disney Parks • Falcon Creek Boutique • Fanci.Me • Glad • Glowmode • Hello Kitty • kiko • LEGOLAND • Level 99 • MADMIA • Monorail Society • Olive and June • Park Prodigy • Pink Lily • PinkBlush • SeaWorld • Stoney Clover Lane • Teleties • Three Wild Flowers • Two Park Princesses • Universal Parks • Wild • Wunder Glow</p>
       <p class="brands-fine">I cover Disney, Universal, SeaWorld, and LEGOLAND as invited media. I am not an official partner of Disney, Universal, SeaWorld, or LEGOLAND.</p>
     </div>
   </section>
@@ -870,6 +878,7 @@ dialog#lightbox .close{
         <div>LEGOLAND <span class="brand-label">Media</span></div>
         <div>SeaWorld <span class="brand-label">Media</span></div>
       </div>
+      <p class="brands-all">Adored Luxe • Bath &amp; Body Works • BaubleBar • Bee Balm • Blue Man Group • Char Charms • Cider • Coastal Hair • ColourPop • Disney Parks • Falcon Creek Boutique • Fanci.Me • Glad • Glowmode • Hello Kitty • kiko • LEGOLAND • Level 99 • MADMIA • Monorail Society • Olive and June • Park Prodigy • Pink Lily • PinkBlush • SeaWorld • Stoney Clover Lane • Teleties • Three Wild Flowers • Two Park Princesses • Universal Parks • Wild • Wunder Glow</p>
       <p class="brands-fine">I cover Disney, Universal, SeaWorld, and LEGOLAND as invited media. I am not an official partner of Disney, Universal, SeaWorld, or LEGOLAND.</p>
     </div>
   </section>
