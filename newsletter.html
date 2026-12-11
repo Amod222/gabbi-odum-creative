@@ -108,6 +108,11 @@ h1 em,h2 em{color:var(--rose-deep);font-style:italic}
   display:inline-flex;align-items:center;min-height:44px;margin-top:6px;
   font-weight:600;color:var(--rose-deep);text-underline-offset:3px;
 }
+.issue-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.issue-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--rose-deep);color:var(--rose-deep);font-weight:600;text-decoration:none}
+.issue-actions a.primary{background:var(--rose-deep);color:#fff}
+.issue-actions a:hover{background:var(--cocoa);border-color:var(--cocoa);color:#fff}
+@media(max-width:560px){.issue-actions a{flex:1 1 100%}}
 .signup{margin-top:34px;text-align:left}
 .signup h2{
   font-family:"Playfair Display",serif;font-weight:600;
@@ -168,7 +173,11 @@ h1 em,h2 em{color:var(--rose-deep);font-style:italic}
         <p class="issue-date">December 11, 2026</p>
         <h2>The First One</h2>
         <p>My very first newsletter: the new website, Christmas at the parks, Wunder Glow, and what I have been working on lately.</p>
-        <a class="read" href="https://docs.google.com/document/d/1N8Gxn9PfnW-gYjmNjsVQNsiIU1NkK8478YAekvSJKYU/edit">Read it</a>
+        <div class="issue-actions">
+          <a class="primary" href="newsletter-issue-1.html">Read the designed issue</a>
+          <a href="https://drive.google.com/uc?id=1kv7L_9uVen0AnkTmlBXGwbgV223RqJko&export=download">Download PDF</a>
+          <a href="https://docs.google.com/document/d/1N8Gxn9PfnW-gYjmNjsVQNsiIU1NkK8478YAekvSJKYU/edit">Google Doc</a>
+        </div>
       </li>
     </ul>
 
