@@ -251,7 +251,24 @@ h1{
 .service-list li{padding:18px 0;border-top:1px solid var(--line)}
 .service-list b{font-family:"Playfair Display",serif;font-weight:600;font-size:1.3rem;display:block;margin-bottom:3px}
 .service-list span{color:var(--cocoa-soft);font-size:.97rem}
+.services-quote{
+  margin:30px 0 0;max-width:44rem;padding:24px 28px;
+  background:var(--paper);border-left:3px solid var(--rose);
+  border-radius:0 18px 18px 0;
+}
+.panel-head .services-quote p{
+  font-family:"Playfair Display",serif;font-style:italic;font-weight:500;
+  font-size:clamp(1.28rem,2.4vw,1.55rem);line-height:1.45;
+  color:var(--cocoa);max-width:none;margin:0;
+}
+.services-quote footer{
+  margin-top:14px;font-family:"Jost",system-ui,sans-serif;font-style:normal;
+  font-weight:600;font-size:.92rem;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--rose-deep);
+}
+.services-deliverables{padding-top:40px}
 @media(max-width:768px){.service-list{grid-template-columns:1fr}}
+@media(max-width:560px){.services-quote{padding:20px 22px}}
 
 /* ---------- park days (wide thumbs) ---------- */
 .park-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
@@ -720,10 +737,14 @@ dialog#lightbox .close{
   <div class="wrap panel-head">
     <p class="eyebrow">Services</p>
     <h2>Ways we can <em>work together.</em></h2>
-    <p>I don't do ads that feel like ads. I tell real stories about products I actually use, in my real life, with my real family. If it fits, my audience will feel it.</p>
+    <p>Video, photos, and stories that feel like me, not an ad. I love finding the story in your product and telling it in a way people actually feel. Every brand I work with is a partnership.</p>
+    <blockquote class="services-quote">
+      <p>&ldquo;You can say the right thing about a product and nobody will listen. You've got to say it in such a way that people will feel it in their gut. Because if they don't feel it, nothing will happen.&rdquo;</p>
+      <footer>Bill Bernbach</footer>
+    </blockquote>
   </div>
 
-  <section class="section" aria-label="Deliverables">
+  <section class="section services-deliverables" aria-label="Deliverables">
     <div class="wrap">
       <ul class="service-list">
         <li><b>TikTok Videos</b><span>Posted to @gabbiodum (27.7K followers, 1.9M likes). Natural, story-driven videos that show your product in real life.</span></li>
