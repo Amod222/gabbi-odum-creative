@@ -497,6 +497,59 @@ button.zoom{border:0;padding:0;background:none;display:block;width:100%;cursor:z
   .contact-box{grid-template-columns:1fr;padding:40px 28px}
 }
 
+/* ---------- newsletter ---------- */
+.newsletter-section{padding:56px 0;background:var(--white)}
+.newsletter-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:24px;
+  padding:42px 48px;display:grid;grid-template-columns:1fr 1.1fr;gap:24px 56px;align-items:center;
+}
+.newsletter-copy h2{font-size:clamp(1.9rem,3.4vw,2.6rem)}
+.newsletter-copy p{color:var(--cocoa-soft);font-size:1.06rem;margin:12px 0 0;max-width:26rem}
+.newsletter-form{margin:0}
+.newsletter-row{display:flex;gap:10px}
+.newsletter-row input[type="email"]{
+  flex:1 1 auto;min-width:0;font:inherit;color:var(--cocoa);background:var(--white);
+  border:1.5px solid var(--line);border-radius:999px;padding:13px 20px;min-height:52px;
+}
+.newsletter-row input[type="email"]::placeholder{color:#a97c72}
+.newsletter-row input[type="email"]:focus{border-color:var(--rose-deep)}
+.newsletter-row input[type="email"]:focus-visible{outline:3px solid var(--rose-deep);outline-offset:3px}
+.newsletter-row button{
+  flex:none;background:var(--rose-deep);border:1.5px solid var(--rose-deep);color:#fff;
+  font-weight:600;padding:13px 28px;border-radius:999px;min-height:52px;
+  transition:background .15s ease,border-color .15s ease;
+}
+.newsletter-row button:hover{background:var(--cocoa);border-color:var(--cocoa)}
+.newsletter-row button:disabled{opacity:.65;cursor:wait}
+.newsletter-note{
+  display:none;margin:14px 0 0;padding:13px 16px;border-radius:14px;
+  background:var(--white);border:1px solid var(--blush);
+  color:var(--cocoa);font-size:.98rem;
+}
+.newsletter-note.show{display:block}
+.newsletter-note a{font-weight:600;color:var(--rose-deep);text-underline-offset:3px;overflow-wrap:anywhere}
+.newsletter-past{margin:12px 0 0;font-size:.94rem}
+.newsletter-past a{font-weight:600;color:var(--rose-deep);text-underline-offset:3px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.newsletter-footer{
+  display:grid;grid-template-columns:1fr 1.1fr;gap:18px 56px;align-items:center;
+  padding:6px 0 26px;margin-bottom:22px;border-bottom:1px solid var(--line);
+}
+.newsletter-footer h2{font-size:1.65rem}
+.newsletter-footer .newsletter-copy p{font-size:1rem;margin-top:7px}
+.newsletter-footer .newsletter-note{background:var(--paper)}
+.newsletter-footer .newsletter-past a{padding:6px 2px;min-height:36px}
+@media(max-width:880px){
+  .newsletter-card{grid-template-columns:1fr;padding:36px 28px;gap:22px}
+  .newsletter-footer{grid-template-columns:1fr;gap:16px}
+}
+@media(max-width:560px){
+  .newsletter-section{padding:44px 0}
+  .newsletter-card{padding:32px 22px}
+  .newsletter-row{flex-direction:column}
+  .newsletter-row button{width:100%}
+}
+
 footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--cocoa-soft);font-size:.92rem}
 .footer-in{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;align-items:center}
 footer a{font-weight:600;color:var(--rose-deep);text-decoration:none;padding:10px 2px;min-height:44px;display:inline-flex;align-items:center}
@@ -734,6 +787,29 @@ dialog#lightbox .close{
         <li>Story sets</li>
       </ul>
       <p class="more-row"><a class="btn btn-ghost" href="#services" data-tab-link="services">See services and formats</a></p>
+    </div>
+  </section>
+
+  <section class="newsletter-section" aria-label="Join my newsletter">
+    <div class="wrap">
+      <div class="newsletter-card">
+        <div class="newsletter-copy">
+          <p class="eyebrow">Newsletter</p>
+          <h2>Join my <em>newsletter</em></h2>
+          <p>Park days, style finds, and a peek behind the scenes, straight to your inbox.</p>
+        </div>
+        <div>
+          <form class="newsletter-form" data-newsletter-location="home" novalidate>
+            <label class="visually-hidden" for="newsletter-email-home">Email address</label>
+            <div class="newsletter-row">
+              <input type="email" id="newsletter-email-home" name="email" placeholder="Your email address" autocomplete="email" inputmode="email" required>
+              <button type="submit">Subscribe</button>
+            </div>
+            <p class="newsletter-note" role="status" aria-live="polite"></p>
+          </form>
+          <p class="newsletter-past"><a href="newsletter.html">Read past newsletters</a></p>
+        </div>
+      </div>
     </div>
   </section>
 </div>
@@ -1086,6 +1162,25 @@ dialog#lightbox .close{
 </main>
 
 <footer>
+  <div class="wrap">
+    <div class="newsletter-footer">
+      <div class="newsletter-copy">
+        <h2>Join my <em>newsletter</em></h2>
+        <p>Park days, style finds, and a peek behind the scenes, straight to your inbox.</p>
+      </div>
+      <div>
+        <form class="newsletter-form" data-newsletter-location="footer" novalidate>
+          <label class="visually-hidden" for="newsletter-email-footer">Email address</label>
+          <div class="newsletter-row">
+            <input type="email" id="newsletter-email-footer" name="email" placeholder="Your email address" autocomplete="email" inputmode="email" required>
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="newsletter-note" role="status" aria-live="polite"></p>
+        </form>
+        <p class="newsletter-past"><a href="newsletter.html">Read past newsletters</a></p>
+      </div>
+    </div>
+  </div>
   <div class="wrap footer-in">
     <span>Gabbi Odum Creative · Central Florida</span>
     <span>
@@ -1179,6 +1274,99 @@ dialog#lightbox .close{
     } else {
       note.textContent = email;
     }
+  });
+})();
+</script>
+<script>
+(function(){
+  // ============================================================
+  // Paste the deployed Apps Script web app URL between the quotes
+  // below. Until then, the form shows a note instead of sending.
+  // ============================================================
+  var WEB_APP_URL = "PASTE_WEB_APP_URL_HERE";
+
+  var CONTACT_EMAIL = 'gabbiodumcollabs@gmail.com';
+  var EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  document.querySelectorAll('.newsletter-form').forEach(function(form){
+    var input = form.querySelector('input[type="email"]');
+    var button = form.querySelector('button[type="submit"]');
+    var note = form.querySelector('.newsletter-note');
+    var location = form.getAttribute('data-newsletter-location') || 'website';
+
+    function showNote(html){
+      note.innerHTML = html;
+      note.classList.add('show');
+    }
+    function hideNote(){
+      note.innerHTML = '';
+      note.classList.remove('show');
+    }
+    function setupNote(){
+      showNote('My newsletter signup is still being set up, so for now please email me directly at ' +
+        '<a href="mailto:' + CONTACT_EMAIL + '?subject=Newsletter%20signup">' + CONTACT_EMAIL + '</a>' +
+        ' and I will add you to the list.');
+    }
+    function errorNote(){
+      showNote('Something went wrong and your signup did not go through. Please try again, or email me directly at ' +
+        '<a href="mailto:' + CONTACT_EMAIL + '?subject=Newsletter%20signup">' + CONTACT_EMAIL + '</a>.');
+    }
+
+    form.addEventListener('submit', function(event){
+      event.preventDefault();
+
+      var email = input.value.trim();
+      if(!EMAIL_PATTERN.test(email)){
+        showNote('Please enter a valid email address so I know where to send it.');
+        input.focus();
+        return;
+      }
+
+      if(WEB_APP_URL === 'PASTE_WEB_APP_URL_HERE'){
+        setupNote();
+        return;
+      }
+
+      hideNote();
+      button.disabled = true;
+      button.textContent = 'Subscribing...';
+
+      var controller = ('AbortController' in window) ? new AbortController() : null;
+      var timeout = setTimeout(function(){
+        if(controller){ controller.abort(); }
+      }, 15000);
+
+      fetch(WEB_APP_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain' },
+        body: JSON.stringify({ email: email, source: 'website' }),
+        signal: controller ? controller.signal : undefined
+      }).then(function(response){
+        clearTimeout(timeout);
+        if(!response.ok){ throw new Error('Request failed'); }
+        return response.json();
+      }).then(function(data){
+        button.disabled = false;
+        button.textContent = 'Subscribe';
+        if(data && data.ok === true){
+          input.value = '';
+          showNote('You are in! Your first newsletter is on its way to your inbox.');
+          if(typeof window.gtag === 'function'){
+            window.gtag('event', 'newsletter_signup', {
+              event_category: 'newsletter',
+              event_label: location
+            });
+          }
+        } else {
+          errorNote();
+        }
+      }).catch(function(){
+        clearTimeout(timeout);
+        button.disabled = false;
+        button.textContent = 'Subscribe';
+        errorNote();
+      });
+    });
   });
 })();
 </script>
