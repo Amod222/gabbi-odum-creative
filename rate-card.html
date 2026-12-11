@@ -1,102 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Request my rate card | Gabbi Odum Creative</title>
-<meta name="description" content="Request Gabbi Odum's rate card for brand collaborations, TikTok videos, Instagram Reels, UGC, and brand photography.">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXXB325P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Request Gabbi Odum's rate card for brand collaborations, UGC, and photography.">
+<link rel="canonical" href="https://gabbiodumcreative.com/rate-card.html">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<title>Request my rate card · Gabbi Odum Creative</title>
+<script>
+  window.GA4_MEASUREMENT_ID = "G-9HLJV8DB1G";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (/^G-[A-Z0-9]+$/.test(window.GA4_MEASUREMENT_ID)) {
+    var gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA4_MEASUREMENT_ID;
+    document.head.appendChild(gaScript);
+    gtag('js', new Date());
+    gtag('config', window.GA4_MEASUREMENT_ID);
+  }
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #fdf1ef; color: #3d2420; font-family: 'Jost', system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
-  a { color: #96485a; }
-  .top { max-width: 720px; width: 100%; margin: 0 auto; padding: 28px 20px 0; }
-  .logo { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 600; color: #3d2420; text-decoration: none; }
-  main { flex: 1; max-width: 720px; width: 100%; margin: 0 auto; padding: 48px 20px 64px; }
-  .card { background: #fffaf8; border: 1px solid #e8c6bf; border-radius: 18px; padding: 36px 32px; box-shadow: 0 8px 30px rgba(61,36,32,.06); }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 34px; font-weight: 600; line-height: 1.2; margin-bottom: 12px; }
-  h1 em { color: #96485a; }
-  p.lede { color: #6f463d; margin-bottom: 26px; }
-  label { display: block; font-weight: 500; margin-bottom: 8px; }
-  input[type="email"] { width: 100%; padding: 14px 16px; font-family: inherit; font-size: 16px; color: #3d2420; background: #fff; border: 1px solid #e8c6bf; border-radius: 12px; outline: none; }
-  input[type="email"]:focus { border-color: #96485a; box-shadow: 0 0 0 3px rgba(150,72,90,.15); }
-  .btn { display: inline-block; margin-top: 18px; padding: 14px 28px; font-family: inherit; font-size: 16px; font-weight: 600; color: #fff; background: #96485a; border: none; border-radius: 999px; cursor: pointer; text-decoration: none; }
-  .btn:hover { background: #7e3c4c; }
-  .btn:disabled { opacity: .6; cursor: default; }
-  .note { margin-top: 16px; font-size: 15px; color: #6f463d; }
-  .note.error { color: #96485a; }
-  .fine { margin-top: 22px; font-size: 14px; color: #6f463d; }
-  .back { display: inline-block; margin-top: 24px; font-size: 15px; }
-  footer { text-align: center; padding: 24px 20px 32px; font-size: 14px; color: #6f463d; }
-  @media (max-width: 560px) { h1 { font-size: 28px; } .card { padding: 28px 22px; } }
+:root{
+  --paper:#fdf1ef;
+  --paper-2:#f7e0da;
+  --blush:#f2d0c8;
+  --rose:#b76e79;
+  --rose-deep:#96485a;
+  --cocoa:#3d2420;
+  --cocoa-soft:#6f463d;
+  --card:#fffaf8;
+  --line:#e8c6bf;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--cocoa);
+  font-family:"Jost",system-ui,sans-serif;font-size:17px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  min-height:100svh;display:flex;flex-direction:column;
+}
+::selection{background:var(--blush)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--rose-deep);outline-offset:3px;
+}
+.brand{
+  font-family:"Playfair Display",serif;font-weight:700;font-size:1.25rem;
+  text-decoration:none;color:var(--cocoa);
+  padding:20px 24px;align-self:flex-start;min-height:44px;
+}
+main{
+  flex:1;display:flex;align-items:center;justify-content:center;
+  padding:24px 20px 56px;
+}
+.card{
+  width:min(540px,100%);background:var(--card);
+  border:1px solid var(--line);border-radius:24px;
+  padding:48px 44px 40px;text-align:center;
+  box-shadow:0 24px 50px rgba(70,39,43,.10);
+}
+.eyebrow{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  margin:0 0 14px;color:var(--rose-deep);font-weight:600;font-size:.94rem;letter-spacing:.03em;
+}
+.eyebrow::before,.eyebrow::after{content:"";width:34px;height:1px;background:var(--rose);flex:none}
+h1{
+  font-family:"Playfair Display",serif;font-weight:600;
+  font-size:clamp(2.1rem,6vw,2.9rem);line-height:1.1;margin:0;letter-spacing:-.01em;
+  text-wrap:balance;
+}
+h1 em{color:var(--rose-deep);font-style:italic}
+.lede{color:var(--cocoa-soft);font-size:1.06rem;margin:16px auto 0;max-width:26rem}
+form{margin-top:30px;text-align:left}
+label{display:block;font-weight:600;margin:0 0 8px}
+input[type="email"]{
+  width:100%;font:inherit;color:var(--cocoa);background:#fff;
+  border:1.5px solid var(--line);border-radius:14px;
+  padding:14px 16px;min-height:54px;
+}
+input[type="email"]::placeholder{color:#a97c72}
+input[type="email"]:focus{border-color:var(--rose-deep)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;margin-top:14px;text-decoration:none;font:inherit;font-weight:600;
+  padding:14px 26px;border-radius:999px;min-height:54px;cursor:pointer;
+  background:var(--rose-deep);border:1.5px solid var(--rose-deep);color:#fff;
+  transition:background .15s ease,border-color .15s ease;
+}
+.btn:hover{background:var(--cocoa);border-color:var(--cocoa)}
+.btn:disabled{opacity:.65;cursor:wait}
+.note{
+  display:none;margin:18px 0 0;padding:14px 16px;border-radius:14px;
+  background:var(--paper);border:1px solid var(--blush);
+  color:var(--cocoa);font-size:.98rem;text-align:left;
+}
+.note.show{display:block}
+.note a{font-weight:600;color:var(--rose-deep);text-underline-offset:3px;overflow-wrap:anywhere}
+.back{
+  display:inline-flex;align-items:center;min-height:44px;margin-top:22px;
+  font-weight:600;color:var(--rose-deep);text-underline-offset:3px;
+}
+@media(max-width:560px){
+  body{font-size:16px}
+  .brand{font-size:1.12rem;padding:16px 18px}
+  main{padding:12px 16px 44px;align-items:flex-start}
+  .card{padding:36px 24px 32px}
+}
+@media(prefers-reduced-motion:reduce){
+  .btn{transition:none}
+}
 </style>
 </head>
 <body>
-<div class="top"><a class="logo" href="https://gabbiodumcreative.com">Gabbi Odum Creative</a></div>
+
+<a class="brand" href="https://gabbiodumcreative.com">Gabbi Odum Creative</a>
+
 <main>
   <div class="card">
-    <h1>Request my <em>rate card.</em></h1>
-    <p class="lede">For brands and businesses. Pop in your work email and I will send my current rate card straight to your inbox.</p>
-    <form id="rate-form" novalidate>
-      <label for="email">Work email</label>
-      <input type="email" id="email" name="email" placeholder="you@yourcompany.com" autocomplete="email" required>
-      <button class="btn" type="submit" id="submit-btn">Send me the rate card</button>
+    <p class="eyebrow">Work with me</p>
+    <h1>Request my <em>rate card</em></h1>
+    <p class="lede">For brands and businesses interested in working together, pop in your work email and I will send my current rates right over.</p>
+
+    <form id="rate-card-form" novalidate>
+      <label for="work-email">Work email</label>
+      <input type="email" id="work-email" name="email" placeholder="you@yourbrand.com" autocomplete="email" inputmode="email" required>
+      <button class="btn" type="submit" id="submit-button">Send me the rate card</button>
       <p class="note" id="form-note" role="status" aria-live="polite"></p>
     </form>
-    <p class="fine">No spam, just the rate card. Your email stays private.</p>
-    <a class="back" href="https://gabbiodumcreative.com">&larr; Back to home</a>
+
+    <a class="back" href="https://gabbiodumcreative.com">Back to home</a>
   </div>
 </main>
-<footer>Gabbi Odum Creative &middot; Central Florida</footer>
+
 <script>
-  var WEB_APP_URL = "PASTE_WEB_APP_URL_HERE";
-  var form = document.getElementById('rate-form');
+(function(){
+  // ============================================================
+  // Paste the deployed Apps Script web app URL between the quotes
+  // below. Until then, the form shows a note instead of sending.
+  // ============================================================
+  var WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyBX3YS7ocqVrOk_DHtg7j2haibLMr2nNl6z2lwobw2OW7cBLrf5p49HidomMue_wB3Jw/exec";
+
+  var form = document.getElementById('rate-card-form');
+  var input = document.getElementById('work-email');
+  var button = document.getElementById('submit-button');
   var note = document.getElementById('form-note');
-  var btn = document.getElementById('submit-btn');
-  form.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    var email = document.getElementById('email').value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-      note.textContent = 'Please enter a valid email address.';
-      note.classList.add('error');
+  var CONTACT_EMAIL = 'gabbiodumcollabs@gmail.com';
+  var EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function showNote(html){
+    note.innerHTML = html;
+    note.classList.add('show');
+  }
+  function hideNote(){
+    note.innerHTML = '';
+    note.classList.remove('show');
+  }
+  function setupNote(){
+    showNote('My request form is still being set up, so for now please email me directly at ' +
+      '<a href="mailto:' + CONTACT_EMAIL + '?subject=Rate%20card%20request">' + CONTACT_EMAIL + '</a>' +
+      ' and I will send my rate card right over.');
+  }
+  function errorNote(){
+    showNote('Something went wrong and your request did not go through. Please try again, or email me directly at ' +
+      '<a href="mailto:' + CONTACT_EMAIL + '?subject=Rate%20card%20request">' + CONTACT_EMAIL + '</a>.');
+  }
+
+  if(WEB_APP_URL === 'https://script.google.com/macros/s/AKfycbyBX3YS7ocqVrOk_DHtg7j2haibLMr2nNl6z2lwobw2OW7cBLrf5p49HidomMue_wB3Jw/exec'){
+    setupNote();
+  }
+
+  form.addEventListener('submit', function(event){
+    event.preventDefault();
+
+    var email = input.value.trim();
+    if(!EMAIL_PATTERN.test(email)){
+      showNote('Please enter a valid work email address so I know where to send it.');
+      input.focus();
       return;
     }
-    if (!WEB_APP_URL || WEB_APP_URL === 'PASTE_WEB_APP_URL_HERE') {
-      note.classList.remove('error');
-      note.innerHTML = 'The request form is being set up. Please email me directly at <a href="mailto:gabbiodumcollabs@gmail.com">gabbiodumcollabs@gmail.com</a> for now.';
+
+    if(WEB_APP_URL === 'https://script.google.com/macros/s/AKfycbyBX3YS7ocqVrOk_DHtg7j2haibLMr2nNl6z2lwobw2OW7cBLrf5p49HidomMue_wB3Jw/exec'){
+      setupNote();
       return;
     }
-    note.textContent = '';
-    note.classList.remove('error');
-    btn.disabled = true;
-    btn.textContent = 'Sending...';
-    var controller = new AbortController();
-    var timer = setTimeout(function () { controller.abort(); }, 15000);
+
+    hideNote();
+    button.disabled = true;
+    button.textContent = 'Sending...';
+
+    var controller = ('AbortController' in window) ? new AbortController() : null;
+    var timeout = setTimeout(function(){
+      if(controller){ controller.abort(); }
+    }, 15000);
+
     fetch(WEB_APP_URL, {
       method: 'POST',
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      headers: { 'Content-Type': 'text/plain' },
       body: JSON.stringify({ email: email }),
-      signal: controller.signal
-    })
-    .then(function (res) { return res.json(); })
-    .then(function (data) {
-      clearTimeout(timer);
-      if (data && data.ok) {
-        window.location.href = 'rate-card-thanks.html?status=' + (data.sent ? 'sent' : 'review');
+      signal: controller ? controller.signal : undefined
+    }).then(function(response){
+      clearTimeout(timeout);
+      if(!response.ok){ throw new Error('Request failed'); }
+      return response.json();
+    }).then(function(data){
+      if(data && data.sent === true){
+        window.location.href = 'rate-card-thanks.html?status=sent';
+      } else if(data && data.sent === false){
+        window.location.href = 'rate-card-thanks.html?status=review';
       } else {
-        throw new Error((data && data.error) || 'Request failed');
+        throw new Error('Unexpected reply');
       }
-    })
-    .catch(function () {
-      clearTimeout(timer);
-      btn.disabled = false;
-      btn.textContent = 'Send me the rate card';
-      note.classList.add('error');
-      note.innerHTML = 'Something went wrong. Please try again or email me directly at <a href="mailto:gabbiodumcollabs@gmail.com">gabbiodumcollabs@gmail.com</a>.';
+    }).catch(function(){
+      clearTimeout(timeout);
+      button.disabled = false;
+      button.textContent = 'Send me the rate card';
+      errorNote();
     });
   });
+})();
 </script>
 </body>
 </html>
