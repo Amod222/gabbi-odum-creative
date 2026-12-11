@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request my rate card | Gabbi Odum Creative</title>
+<meta name="description" content="Request Gabbi Odum's rate card for brand collaborations, TikTok videos, Instagram Reels, UGC, and brand photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #fdf1ef; color: #3d2420; font-family: 'Jost', system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+  a { color: #96485a; }
+  .top { max-width: 720px; width: 100%; margin: 0 auto; padding: 28px 20px 0; }
+  .logo { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 600; color: #3d2420; text-decoration: none; }
+  main { flex: 1; max-width: 720px; width: 100%; margin: 0 auto; padding: 48px 20px 64px; }
+  .card { background: #fffaf8; border: 1px solid #e8c6bf; border-radius: 18px; padding: 36px 32px; box-shadow: 0 8px 30px rgba(61,36,32,.06); }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 34px; font-weight: 600; line-height: 1.2; margin-bottom: 12px; }
+  h1 em { color: #96485a; }
+  p.lede { color: #6f463d; margin-bottom: 26px; }
+  label { display: block; font-weight: 500; margin-bottom: 8px; }
+  input[type="email"] { width: 100%; padding: 14px 16px; font-family: inherit; font-size: 16px; color: #3d2420; background: #fff; border: 1px solid #e8c6bf; border-radius: 12px; outline: none; }
+  input[type="email"]:focus { border-color: #96485a; box-shadow: 0 0 0 3px rgba(150,72,90,.15); }
+  .btn { display: inline-block; margin-top: 18px; padding: 14px 28px; font-family: inherit; font-size: 16px; font-weight: 600; color: #fff; background: #96485a; border: none; border-radius: 999px; cursor: pointer; text-decoration: none; }
+  .btn:hover { background: #7e3c4c; }
+  .btn:disabled { opacity: .6; cursor: default; }
+  .note { margin-top: 16px; font-size: 15px; color: #6f463d; }
+  .note.error { color: #96485a; }
+  .fine { margin-top: 22px; font-size: 14px; color: #6f463d; }
+  .back { display: inline-block; margin-top: 24px; font-size: 15px; }
+  footer { text-align: center; padding: 24px 20px 32px; font-size: 14px; color: #6f463d; }
+  @media (max-width: 560px) { h1 { font-size: 28px; } .card { padding: 28px 22px; } }
+</style>
+</head>
+<body>
+<div class="top"><a class="logo" href="https://gabbiodumcreative.com">Gabbi Odum Creative</a></div>
+<main>
+  <div class="card">
+    <h1>Request my <em>rate card.</em></h1>
+    <p class="lede">For brands and businesses. Pop in your work email and I will send my current rate card straight to your inbox.</p>
+    <form id="rate-form" novalidate>
+      <label for="email">Work email</label>
+      <input type="email" id="email" name="email" placeholder="you@yourcompany.com" autocomplete="email" required>
+      <button class="btn" type="submit" id="submit-btn">Send me the rate card</button>
+      <p class="note" id="form-note" role="status" aria-live="polite"></p>
+    </form>
+    <p class="fine">No spam, just the rate card. Your email stays private.</p>
+    <a class="back" href="https://gabbiodumcreative.com">&larr; Back to home</a>
+  </div>
+</main>
+<footer>Gabbi Odum Creative &middot; Central Florida</footer>
+<script>
+  var WEB_APP_URL = "PASTE_WEB_APP_URL_HERE";
+  var form = document.getElementById('rate-form');
+  var note = document.getElementById('form-note');
+  var btn = document.getElementById('submit-btn');
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      note.textContent = 'Please enter a valid email address.';
+      note.classList.add('error');
+      return;
+    }
+    if (!WEB_APP_URL || WEB_APP_URL === 'PASTE_WEB_APP_URL_HERE') {
+      note.classList.remove('error');
+      note.innerHTML = 'The request form is being set up. Please email me directly at <a href="mailto:gabbiodumcollabs@gmail.com">gabbiodumcollabs@gmail.com</a> for now.';
+      return;
+    }
+    note.textContent = '';
+    note.classList.remove('error');
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    var controller = new AbortController();
+    var timer = setTimeout(function () { controller.abort(); }, 15000);
+    fetch(WEB_APP_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ email: email }),
+      signal: controller.signal
+    })
+    .then(function (res) { return res.json(); })
+    .then(function (data) {
+      clearTimeout(timer);
+      if (data && data.ok) {
+        window.location.href = 'rate-card-thanks.html?status=' + (data.sent ? 'sent' : 'review');
+      } else {
+        throw new Error((data && data.error) || 'Request failed');
+      }
+    })
+    .catch(function () {
+      clearTimeout(timer);
+      btn.disabled = false;
+      btn.textContent = 'Send me the rate card';
+      note.classList.add('error');
+      note.innerHTML = 'Something went wrong. Please try again or email me directly at <a href="mailto:gabbiodumcollabs@gmail.com">gabbiodumcollabs@gmail.com</a>.';
+    });
+  });
+</script>
+</body>
+</html>
