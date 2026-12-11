@@ -227,6 +227,17 @@ h1{
 .stats-socials a:hover{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
 .stats-socials svg{width:19px;height:19px;display:block}
 .stats-note{font-size:.92rem;color:var(--cocoa-soft);margin:0}
+/* Desktop stats compression (mobile rules below are unchanged) */
+@media(min-width:861px){
+  .stats{padding:48px 0 40px}
+  .stats-head{margin-bottom:24px}
+  .audience-card{padding:28px 40px 24px}
+  .primary-stats{margin-top:20px}
+  .primary-stat{padding:13px 0 11px}
+  .secondary-stats{margin-top:0}
+  .secondary-stat{padding:11px 0 3px}
+  .audience-line{margin-top:10px;padding-top:12px}
+}
 @media(max-width:860px){
   .audience-cards{grid-template-columns:1fr}
   .stats{padding:50px 0 44px}
