@@ -325,6 +325,20 @@ a.work-card:hover{border-color:var(--rose);box-shadow:0 16px 36px rgba(70,39,43,
   .brand-strip div{flex-basis:calc(50% - 10px);max-width:none;padding:11px 2px}
   .brands-all{margin-top:16px;font-size:.9rem;line-height:1.6}
 }
+/* Desktop only: main brands + full list read as one compact block (mobile unchanged) */
+@media(min-width:769px){
+  .brands-section{padding:44px 0 48px}
+  .brands-section .section-top{margin-bottom:20px}
+  .brands-block{
+    background:var(--paper);border:1px solid var(--line);border-radius:24px;
+    padding:6px 28px 18px;
+  }
+  .brands-block .brand-strip{border-top:0;gap:0 24px}
+  .brands-block .brand-strip div{padding:11px 2px}
+  .brands-block .brand-label{background:var(--white)}
+  .brands-block .brands-all{margin-top:13px;max-width:920px;line-height:1.6}
+  .brands-block .brands-fine{margin-top:7px}
+}
 
 /* ---------- services preview + tab ---------- */
 .chip-row{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
@@ -658,27 +672,29 @@ dialog#lightbox .close{
   </section>
 
 
-  <section class="section" aria-label="Brands">
+  <section class="section brands-section" aria-label="Brands">
     <div class="wrap">
       <div class="section-top">
         <div class="section-heading"><p class="eyebrow">Partnerships</p><h2>Brands and partners.</h2></div>
         <p>Affiliate, collaboration, ambassador, or invited media coverage. I label each one clearly.</p>
       </div>
-      <div class="brand-strip">
-        <div>Adored Luxe <span class="brand-label">Affiliate partner</span></div>
-        <div>Cider <span class="brand-label">Brand collaboration</span></div>
-        <div>Glad <span class="brand-label">Brand collaboration</span></div>
-        <div>Bath &amp; Body Works <span class="brand-label">Brand collaboration</span></div>
-        <div>Falcon Creek Boutique <span class="brand-label">Brand ambassador</span></div>
-        <div>Coastal Hair <span class="brand-label">Brand collaboration</span></div>
-        <div>Three Wild Flowers <span class="brand-label">Brand collaboration</span></div>
-        <div>Universal Parks <span class="brand-label">Media</span></div>
-        <div>Disney Parks <span class="brand-label">Media</span></div>
-        <div>LEGOLAND <span class="brand-label">Media</span></div>
-        <div>SeaWorld <span class="brand-label">Media</span></div>
+      <div class="brands-block">
+        <div class="brand-strip">
+          <div>Adored Luxe <span class="brand-label">Affiliate partner</span></div>
+          <div>Cider <span class="brand-label">Brand collaboration</span></div>
+          <div>Glad <span class="brand-label">Brand collaboration</span></div>
+          <div>Bath &amp; Body Works <span class="brand-label">Brand collaboration</span></div>
+          <div>Falcon Creek Boutique <span class="brand-label">Brand ambassador</span></div>
+          <div>Coastal Hair <span class="brand-label">Brand collaboration</span></div>
+          <div>Three Wild Flowers <span class="brand-label">Brand collaboration</span></div>
+          <div>Universal Parks <span class="brand-label">Media</span></div>
+          <div>Disney Parks <span class="brand-label">Media</span></div>
+          <div>LEGOLAND <span class="brand-label">Media</span></div>
+          <div>SeaWorld <span class="brand-label">Media</span></div>
+        </div>
+        <p class="brands-all">Adored Luxe • Bath &amp; Body Works • BaubleBar • Bee Balm • Blue Man Group • Char Charms • Cider • Coastal Hair • ColourPop • Disney Parks • Falcon Creek Boutique • Fanci.Me • Glad • Glowmode • Hello Kitty • kiko • LEGOLAND • Level 99 • MADMIA • Monorail Society • Olive and June • Park Prodigy • Pink Lily • PinkBlush • SeaWorld • Stoney Clover Lane • Teleties • Three Wild Flowers • Two Park Princesses • Universal Parks • Wild • Wunder Glow</p>
+        <p class="brands-fine">I cover Disney, Universal, SeaWorld, and LEGOLAND as invited media. I am not an official partner of Disney, Universal, SeaWorld, or LEGOLAND.</p>
       </div>
-      <p class="brands-all">Adored Luxe • Bath &amp; Body Works • BaubleBar • Bee Balm • Blue Man Group • Char Charms • Cider • Coastal Hair • ColourPop • Disney Parks • Falcon Creek Boutique • Fanci.Me • Glad • Glowmode • Hello Kitty • kiko • LEGOLAND • Level 99 • MADMIA • Monorail Society • Olive and June • Park Prodigy • Pink Lily • PinkBlush • SeaWorld • Stoney Clover Lane • Teleties • Three Wild Flowers • Two Park Princesses • Universal Parks • Wild • Wunder Glow</p>
-      <p class="brands-fine">I cover Disney, Universal, SeaWorld, and LEGOLAND as invited media. I am not an official partner of Disney, Universal, SeaWorld, or LEGOLAND.</p>
     </div>
   </section>
 
