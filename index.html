@@ -168,19 +168,55 @@ h1{
 }
 
 /* ---------- stats ---------- */
-.stats{background:var(--white);border-bottom:1px solid var(--line);padding:32px 0 26px}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.stat{padding:2px 28px}
-.stat:first-child{padding-left:0}
-.stat + .stat{border-left:1px solid var(--line)}
-.stat b{font-family:"Playfair Display",serif;font-weight:600;font-size:2.4rem;line-height:1.05;display:block;color:var(--rose-deep)}
-.stat span{font-size:.94rem;color:var(--cocoa-soft);white-space:nowrap}
+.stats{background:var(--white);border-bottom:1px solid var(--line);padding:64px 0 52px}
+.stats-head{
+  display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;
+  gap:12px 40px;margin-bottom:32px;
+}
+.stats-head p.lead-in{margin:0;color:var(--cocoa-soft);max-width:27rem;font-size:1.05rem}
+.audience-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.audience-card{
+  border:1px solid var(--line);border-radius:24px;padding:38px 40px 30px;
+  display:flex;flex-direction:column;
+}
+.card-tiktok{background:var(--cocoa-deep);border-color:var(--cocoa-deep);color:var(--paper)}
+.card-instagram{background:var(--paper);color:var(--cocoa)}
+.platform-row{display:flex;align-items:center;gap:15px}
+.platform-icon{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;flex:none}
+.platform-icon svg{width:22px;height:22px;display:block}
+.card-tiktok .platform-icon{background:rgba(253,241,239,.13);color:var(--paper)}
+.card-instagram .platform-icon{background:var(--white);border:1px solid var(--line);color:var(--rose-deep)}
+.platform-row h3{font-family:"Playfair Display",serif;font-weight:600;font-size:2rem;line-height:1;margin:0}
+.platform-row p{margin:4px 0 0;font-size:.98rem;font-weight:500}
+.card-tiktok .platform-row p{color:#efd2ca}
+.card-instagram .platform-row p{color:var(--cocoa-soft)}
+.engagement{margin:36px 0 30px}
+.engagement span{
+  display:block;font-weight:600;font-size:.95rem;letter-spacing:.09em;text-transform:uppercase;
+}
+.card-tiktok .engagement span{color:#f2b8ae}
+.card-instagram .engagement span{color:var(--rose-deep)}
+.engagement b{
+  display:block;font-family:"Playfair Display",serif;font-weight:600;
+  font-size:clamp(5.2rem,8.5vw,7.4rem);line-height:.98;letter-spacing:-.02em;margin-top:6px;
+}
+.card-tiktok .engagement b{color:#f2b8ae}
+.card-instagram .engagement b{color:var(--rose-deep)}
+.card-stats{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;flex:1;align-content:space-between}
+.card-stat{padding:19px 0 17px}
+.card-tiktok .card-stat{border-top:1px solid rgba(253,241,239,.24)}
+.card-instagram .card-stat{border-top:1px solid var(--line)}
+.card-stat b{font-family:"Playfair Display",serif;font-weight:600;font-size:2.05rem;line-height:1.08;display:block}
+.card-stat span{display:block;margin-top:3px;font-size:.96rem;line-height:1.35}
+.card-tiktok .card-stat span{color:#efd2ca}
+.card-instagram .card-stat span{color:var(--cocoa-soft)}
+.audience-line{margin:4px 0 0;padding-top:19px;font-size:1.02rem;font-weight:500}
+.card-tiktok .audience-line{border-top:1px solid rgba(253,241,239,.24);color:#efd2ca}
+.audience-line b{color:var(--paper);font-weight:600}
 .stats-row{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 36px;
-  margin-top:24px;padding-top:20px;border-top:1px solid var(--line);
+  margin-top:24px;
 }
-.stats-detail{display:flex;flex-wrap:wrap;gap:6px 32px;font-size:.94rem;color:var(--cocoa-soft)}
-.stats-detail b{color:var(--cocoa);font-weight:600}
 .stats-socials{display:flex;gap:10px}
 .stats-socials a{
   width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
@@ -188,12 +224,20 @@ h1{
 }
 .stats-socials a:hover{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
 .stats-socials svg{width:19px;height:19px;display:block}
-.stats-note{font-size:.88rem;color:var(--cocoa-soft);margin:12px 0 0}
-@media(max-width:768px){
-  .stats-grid{grid-template-columns:1fr 1fr;gap:22px 0}
-  .stat{padding:0 18px}
-  .stat:nth-child(odd){padding-left:0;border-left:0}
-  .stat b{font-size:1.95rem}
+.stats-note{font-size:.92rem;color:var(--cocoa-soft);margin:0}
+@media(max-width:860px){
+  .audience-cards{grid-template-columns:1fr}
+  .stats{padding:50px 0 44px}
+}
+@media(max-width:560px){
+  .audience-card{padding:30px 25px 24px}
+  .engagement{margin:30px 0 26px}
+  .engagement b{font-size:5.4rem}
+  .card-stats{gap:0 22px}
+  .card-stat{padding:16px 0 14px}
+  .card-stat b{font-size:1.68rem}
+  .card-stat span{font-size:.92rem}
+  .platform-row h3{font-size:1.8rem}
 }
 
 /* ---------- what I create ---------- */
@@ -398,8 +442,6 @@ dialog#lightbox .close{
   .section-top p,.panel-head p{font-size:1rem}
   .create-item p,.work-card p,.service-list span,.featured-row p{font-size:1rem}
   .kind{font-size:.9rem}
-  .stat span{white-space:normal}
-  .stats-detail{gap:6px 20px}
   .work-grid.four{grid-auto-rows:auto}
   .brand-strip{grid-template-columns:1fr}
   .footer-in{flex-direction:column;align-items:flex-start;gap:4px}
@@ -461,20 +503,43 @@ dialog#lightbox .close{
     </div>
   </header>
 
-  <div class="stats" aria-label="My audience at a glance">
+  <section class="stats" aria-label="My audience at a glance">
     <div class="wrap">
-      <div class="stats-grid">
-        <div class="stat"><b>27.7K</b><span>TikTok followers</span></div>
-        <div class="stat"><b>1.9M</b><span>TikTok likes</span></div>
-        <div class="stat"><b>7,559</b><span>Instagram followers</span></div>
-        <div class="stat"><b>1.4M</b><span>plays on my top video</span></div>
+      <div class="stats-head">
+        <div class="section-heading"><p class="eyebrow">Audience</p><h2>The audience, by the <em>numbers.</em></h2></div>
+        <p class="lead-in">Strong engagement, steady views, and a mostly US audience across TikTok and Instagram.</p>
+      </div>
+      <div class="audience-cards">
+        <article class="audience-card card-tiktok" aria-label="TikTok audience statistics">
+          <div class="platform-row">
+            <span class="platform-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></span>
+            <div><h3>TikTok</h3><p>@gabbiodum</p></div>
+          </div>
+          <div class="engagement"><span>Engagement rate</span><b>8.2%</b></div>
+          <div class="card-stats">
+            <div class="card-stat"><b>27.7K</b><span>Followers</span></div>
+            <div class="card-stat"><b>309,611</b><span>Views in 28 days</span></div>
+            <div class="card-stat"><b>1.9M</b><span>Total likes</span></div>
+            <div class="card-stat"><b>1.4M</b><span>Plays on top video</span></div>
+          </div>
+          <p class="audience-line"><b>68% female</b> · <b>70.7% US</b> audience</p>
+        </article>
+        <article class="audience-card card-instagram" aria-label="Instagram audience statistics">
+          <div class="platform-row">
+            <span class="platform-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></span>
+            <div><h3>Instagram</h3><p>@gabbiodum</p></div>
+          </div>
+          <div class="engagement"><span>Engagement rate</span><b>5.9%</b></div>
+          <div class="card-stats">
+            <div class="card-stat"><b>7,559</b><span>Followers</span></div>
+            <div class="card-stat"><b>456,327</b><span>Views in 30 days</span></div>
+            <div class="card-stat"><b>3.4K</b><span>Average Reel plays</span></div>
+            <div class="card-stat"><b>97%</b><span>US audience</span></div>
+          </div>
+        </article>
       </div>
       <div class="stats-row">
-        <div class="stats-detail" aria-label="Recent audience performance as of December 9, 2026">
-          <span><b>309,611</b> TikTok views in 28 days · 8.2% engagement</span>
-          <span><b>456,327</b> Instagram views in 30 days · 5.9% engagement</span>
-          <span><b>68% female · 70.7% US</b> TikTok audience</span>
-        </div>
+        <p class="stats-note">Real numbers, pulled December 9, 2026.</p>
         <div class="stats-socials" aria-label="Follow me on social media">
           <a href="https://www.tiktok.com/@gabbiodum" target="_blank" rel="noopener" aria-label="Follow me on TikTok, @gabbiodum" title="TikTok @gabbiodum">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
@@ -490,9 +555,8 @@ dialog#lightbox .close{
           </a>
         </div>
       </div>
-      <p class="stats-note">Real numbers, pulled December 9, 2026.</p>
     </div>
-  </div>
+  </section>
 
   <section class="section" aria-label="What I create">
     <div class="wrap">
