@@ -2,6 +2,12 @@
 
 This staging branch holds the upgraded Gabbi Odum Creative site redesign. `main` (live site) has NOT been modified or merged.
 
+## Latest Update: "Why I do this" Story Integrated
+Found Aaron's/Gabbi's original **"From my heart / Why I create"** passage in live `newsletter-issue-1.html` and wove a tightened, warm, first-person version into:
+- **About tab (`#why-i-do-this`)**: Dedicated cream band right after the intro story, alternating cleanly before Content Pillars (white) and FAQ (cream).
+- **Home tab**: Crisp one-line italic pull-quote teaser right below the metrics strip linking straight to the About tab.
+- Re-verified on Desktop (`1440x900`) and Mobile (`390x844`): zero overflow, zero em dashes, zero public dollar rates.
+
 ## Upload Bundle (Zero Binary Corruption)
 Because binary WebP/PNG assets and large HTML uploads via MCP text endpoints can be truncated or corrupted, the complete QA-verified build (`index.html` + all 17 WebP photos + `icon-192.png` + `apple-touch-icon.png`) is packaged in `gabbi-odum-creative-staging-dec19.zip`.
 
@@ -22,15 +28,3 @@ Before merging this PR:
    - Newsletter signup
    - Company-domain gated rate card request
 5. Submit `https://gabbiodumcreative.com/sitemap.xml` in Google Search Console after merge.
-
-## Brand & Technical Checks Verified (Pass 2)
-- Zero em dashes in visible copy
-- Zero public dollar rates or rate tables
-- Zero base64 image blobs
-- Hello Kitty removed; IG 97% US unverified claim removed
-- Exact invited-media disclaimer verbatim included
-- Pinterest domain verification meta (`ff6b31aee7f216d0413ee806e134cad0`) present
-- Single-load `GTM-NXXB325P` (no duplicate `gtag` script for `G-9HLJV8DB1G`)
-- One deduplicated JSON-LD `Person` schema block (valid JSON)
-- `sessionStorage` UTM & brand-slug attribution feeding all 9 `dataLayer` events and appended to inquiry `mailto:` body
-- Safe Media Kit PDF link only; old rate card PDF never publicly linked
