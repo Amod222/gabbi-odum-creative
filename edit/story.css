@@ -665,3 +665,18 @@ header nav.open{height:calc(100svh - 70px);max-height:none;padding-bottom:32px;b
 .cover .switch button{width:34px;height:38px;font-size:17px}
 .cover .switch span{display:none}
 }
+
+/* v15 fix pass 2 Dec 22 2026: hero face crop, Glad cover, CTA hierarchy */
+/* Glad card: show the full frame so the top title and bottom logo never clip */
+.collection .entry img[src$="brand-glad.webp"]{object-fit:contain;background:#e9e3da}
+@media(max-width:820px){
+/* Header CTA stays sticky and visible; drop the duplicate hero link on small screens */
+.hero .actions .line{display:none}
+}
+@media(max-width:590px){
+/* Short mobile hero band: centre each slide on the face, not the dress */
+.hero .cover img[src$="/49000.webp"]{object-position:50% 44%}
+.hero .cover img[src$="/about-beach-girls.webp"]{object-position:50% 52%}
+.hero .cover img[src$="/universal.webp"]{object-position:50% 9%}
+.hero .cover img[src$="/55139.webp"]{object-position:50% 40%}
+}
