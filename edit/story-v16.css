@@ -450,10 +450,6 @@ main section small:not(.info small){font-size:15px;letter-spacing:.12em;color:#8
 #work .features>.entry img{object-position:50% 0;aspect-ratio:4/5}
 #work .features>.entry .play{right:12px;top:auto;bottom:12px}
 .channels h3{font:30px Play,serif}.total{margin:20px 0;color:#773f4c;font-size:20px}.total b{font-size:clamp(44px,4.9vw,78px)}.subs span{font-size:17px}.subs b{margin-top:4px}
-#opening{display:none;position:fixed;inset:0;background:#fbf1eb;z-index:100;place-items:center;animation:lift .48s 1.12s ease-in-out forwards}
-#opening.run{display:grid}#opening img{width:min(72vw,365px);mix-blend-mode:multiply;animation:clear 1s ease-out;mask-image:radial-gradient(ellipse,#000 52%,transparent 71%)}
-#opening button{position:absolute;bottom:9%;font:18px Jost;padding:12px 23px}
-@keyframes lift{to{transform:translateY(-105%)}}@keyframes clear{from{opacity:0;transform:scale(.94)}}
 @media(max-width:1050px){#menu{display:block;font-size:24px;min-width:35px}header .btn{margin-left:auto}header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:12px 6vw;max-height:76svh;overflow:auto}header nav.open{display:grid;gap:0}nav a{padding:11px 0}}
 @media(max-width:620px){.marks{grid-template-columns:repeat(2,1fr)}.marks img{height:71px}#work .features>div .worklinks a:last-child{display:block}main section small:not(.info small){font-size:14px}.subs span{font-size:16px}}
 #photography{background:#faefea;padding-block:clamp(48px,6vw,100px)}
@@ -481,27 +477,17 @@ main section small:not(.info small){font-size:15px;letter-spacing:.12em;color:#8
 @media(max-width:820px){.photos .zoom:nth-child(3),.photos .zoom:nth-child(6){grid-column:span 1}.photos .zoom:nth-child(3) img,.photos .zoom:nth-child(6) img{aspect-ratio:3/4}.sequence{margin-top:25px;gap:10px;grid-template-columns:1fr 1fr}.sequence button:first-child{grid-column:1/-1}.sequence button:first-child img{aspect-ratio:1.1;object-position:center 64%}#roster ul{columns:2;font-size:16px}.camera>img{aspect-ratio:4/5}.spread img:nth-child(2){object-position:50% 45%}}
 @media(max-width:400px){#intro-play{padding:0 8px;font-size:13px}.switch span{display:none}.switch{gap:0}.word{font-size:21px}header{gap:5px}}
 @media(prefers-reduced-motion:no-preference){.enter{animation:pagein .65s ease-out both}@keyframes pagein{from{opacity:.35;transform:translateY(13px)}to{opacity:1;transform:none}}}
-@media(prefers-reduced-motion:reduce){#opening.run{display:none}.zoom:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){.zoom:hover img{transform:none}}
 #photography .zoom{border-radius:clamp(40px,5vw,95px) var(--edge) var(--edge)}
 #photography .row .line{margin-top:0}
 #photography .zoom img{border-radius:inherit}
 .channels h3 span{font:20px Jost,sans-serif}
 #viewer .exit{z-index:1}
 #viewer img{touch-action:pan-y pinch-zoom}
-#opening button:focus-visible,.zoom:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
-#opening{animation:none;overflow:hidden}
-#opening.finishing{opacity:0;transition:opacity .32s;pointer-events:none}
-#opening video{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);width:min(165vw,850px,125vh);max-width:none;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse,#000 48%,transparent 70%)}
-#opening>div{position:absolute;bottom:10%;display:flex;align-items:center;gap:10px}
-#opening button{position:static;font:500 16px Jost,sans-serif;padding:14px;color:var(--ink)}
-#opening .audio{background:var(--rose);color:white;border-radius:5px}
+.zoom:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
 .case-link{display:block;font:17px/1.45 Jost,sans-serif;color:var(--rose);max-width:42ch;margin:16px 0}
 .case-link:hover{text-decoration:underline}
 .project a.original:not(.btn){position:relative;display:block;width:fit-content;margin:auto}
-#opening.run{animation:signatureExit 1.03s ease both;pointer-events:none}
-#opening video{top:50%;animation:signatureMark 1s ease-out both}
-@keyframes signatureExit{0%,78%{opacity:1}100%{opacity:0}}
-@keyframes signatureMark{from{transform:translate(-50%,-50%) scale(.84);opacity:.35}35%{opacity:1}to{transform:translate(-50%,-50%) scale(1.03)}}
 .demographics,.channel-logo{display:none}
 @media(min-width:821px){
  #stats{display:grid;grid-template-columns:34% 1fr;column-gap:6%;grid-template-rows:auto auto auto 1fr auto}
