@@ -680,3 +680,22 @@ header nav.open{height:calc(100svh - 70px);max-height:none;padding-bottom:32px;b
 .hero .cover img[src$="/universal.webp"]{object-position:50% 9%}
 .hero .cover img[src$="/55139.webp"]{object-position:50% 40%}
 }
+
+/* v15 fix pass 3 Dec 22 2026: restore tall ChatGPT mobile hero (fix passes 1-2 shortened it to a band) */
+@media(max-width:820px){
+.hero .cover{height:auto;aspect-ratio:1;width:calc(100% - 2 * var(--pad));align-self:center;margin-top:14px}
+.cover img[src$="/49000.webp"]{object-position:50% 82%}
+.cover img[src$="/about-beach-girls.webp"]{object-position:50% 86%}
+.cover img[src$="/universal.webp"]{object-position:50% 35%}
+.cover img[src$="/55139.webp"]{object-position:50% 96%}
+.cover .switch{right:14px;bottom:14px;height:52px;background:#fffaf6f2;border-radius:14px;padding:0 10px;box-shadow:0 2px 10px #46272b1f}
+.cover .switch button{width:42px;height:52px;font-size:20px}
+.hero .intro{padding-top:26px;padding-bottom:30px}
+}
+@media(max-width:590px){
+.hero .cover{height:auto;aspect-ratio:1;margin-top:14px}
+.hero .intro .role{margin-top:.55em}
+.hero .intro .role+p{margin:1em 0}
+.hero .case-link{margin:14px 0}
+.hero .actions{margin-top:10px}
+}

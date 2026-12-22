@@ -138,3 +138,15 @@ if('IntersectionObserver' in window&&!minimize.matches){
  }),{threshold:.08})
  all('main section h2,.sequence button,.marks,.spread img').forEach(el=>reveal.observe(el))
 }
+
+// Opening signature animation (ChatGPT reference): cream overlay, logo video, clears itself, tap to skip.
+// Homepage only, respects reduced motion. CSS for #opening already ships in story.css.
+if(one('.hero .cover')&&!minimize.matches&&!one('#opening')){
+ const opening=document.createElement('div')
+ opening.id='opening';opening.className='run';opening.setAttribute('aria-hidden','true')
+ opening.innerHTML='<video muted playsinline autoplay preload="auto" poster="edit/logo.webp" src="edit/signature.mp4"></video>'
+ document.body.appendChild(opening)
+ const closeOpening=()=>{opening.classList.add('finishing');setTimeout(()=>opening.remove(),360)}
+ setTimeout(closeOpening,1500)
+ opening.addEventListener('click',()=>opening.remove())
+}
