@@ -685,3 +685,18 @@ header nav.open{height:calc(100svh - 70px);max-height:none;padding-bottom:32px;b
 .sequence button:nth-child(2),.network:nth-child(2),.features>div .entry:first-child{animation-delay:.09s}
 .sequence button:nth-child(3),.features>div .entry:nth-child(2){animation-delay:.18s}
 @media(prefers-reduced-motion:reduce){#work .entry:hover .art img{transform:none}.logo-track{animation:none}}
+
+/* Dec 23 2026 fix: long About copy made the two-column split cramped and the beach photo an extreme tall crop at phone/tablet widths (Aaron screenshot). Stack splits earlier, natural photo crop, desktop unchanged. */
+@media(max-width:1100px){
+.split,#about,#contact{grid-template-columns:1fr}
+#about>div{padding:55px var(--pad);max-width:780px}
+#about img{width:100%;height:auto;max-height:600px;aspect-ratio:5/4;object-fit:cover;object-position:50% 35%;border-radius:0}
+#services .camera{display:none}
+#contact{gap:36px}
+}
+@media(max-width:590px){
+#about>div{padding:44px var(--pad)}
+#about img{aspect-ratio:4/3;max-height:460px;object-position:50% 32%}
+}
+html,body{overflow-x:clip}
+img{max-width:100%}
