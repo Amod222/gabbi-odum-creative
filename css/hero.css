@@ -1,0 +1,418 @@
+/* ==========================================================================
+   Gabbi Odum Creative: Chapter 01, Editorial Magazine-Cover Hero (v4.7.1)
+   - Uses 100% untouched full-resolution gabbi-beach-hero-smile-camera-2057.webp
+   - Zero AI sky extension, zero synthetic hair/camera edge masks
+   - Zoomed-out landscape framing across 1280px, 1440px, 1920px, and 2560px
+   - 0.9s gentle image settle (1.03 -> 1.0), soft type rise, & scroll parallax
+   - Cashmere Linen (#F6F1EA) + Wine Charcoal (#2C1D22) + Deep Bordeaux (#5C2232)
+   ========================================================================== */
+
+@keyframes heroImageSettle {
+  from {
+    transform: scale(1.03);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes heroTypeRise {
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroMetaRise {
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 640px;
+  max-height: 940px;
+  overflow: clip;
+  isolation: isolate;
+  background-color: var(--surface-dune);
+  --hero-plate-y: 0px;
+  --hero-masthead-y: 0px;
+  --hero-anchor-y: 0px;
+  --hero-masthead-opacity: 1;
+}
+
+/* Single Untouched Full-Bleed Photograph Layer */
+.hero__layer {
+  position: absolute;
+  inset: -20px 0;
+  width: 100%;
+  height: calc(100% + 40px);
+  transform: translate3d(0, var(--hero-plate-y), 0);
+  will-change: transform;
+}
+
+.hero__layer--bg {
+  z-index: 1;
+}
+
+.hero__picture,
+.hero__media {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Mobile framing: keeps Gabbi large, centered-right, vibrant, and unclipped */
+.hero__media {
+  object-fit: cover;
+  object-position: 68% 22%;
+  user-select: none;
+  -webkit-user-drag: none;
+  animation: heroImageSettle 820ms var(--ease-editorial) both;
+}
+
+/* Soft barely-visible atmospheric readability veils (no boxes, no hard edges) */
+.hero__veil {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(246, 241, 234, 0.24) 0%,
+      rgba(246, 241, 234, 0) 22%
+    ),
+    linear-gradient(
+      to top,
+      #F6F1EA 0%,
+      rgba(246, 241, 234, 0.95) 20%,
+      rgba(246, 241, 234, 0.56) 29%,
+      rgba(246, 241, 234, 0) 39%
+    );
+}
+
+/* Editorial Cover Content Overlay */
+.hero__content {
+  position: relative;
+  z-index: 3;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: calc(var(--header-height-mobile) + clamp(22px, 4.4vh, 42px));
+  padding-bottom: clamp(22px, 3.6vh, 36px);
+}
+
+.hero__masthead-wrap {
+  transform: translate3d(0, var(--hero-masthead-y), 0);
+  opacity: var(--hero-masthead-opacity);
+  will-change: transform, opacity;
+}
+
+.hero__masthead-rise {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  animation: heroTypeRise 780ms var(--ease-editorial) both;
+}
+
+.hero__kicker {
+  display: none;
+}
+
+.hero__masthead {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: var(--font-display);
+  font-size: clamp(3.65rem, 19.5vw, 5.25rem);
+  font-weight: 300;
+  line-height: 0.88;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: rgba(44, 29, 34, 0.95);
+  user-select: none;
+}
+
+.hero__word {
+  display: block;
+}
+
+.hero__anchor {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.95rem;
+  transform: translate3d(0, var(--hero-anchor-y), 0);
+  will-change: transform;
+}
+
+.hero__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  animation: heroMetaRise 720ms var(--ease-editorial) 90ms both;
+}
+
+.hero__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--accent-sienna);
+}
+
+.hero__tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.38rem, 5.4vw, 1.72rem);
+  line-height: 1.15;
+  color: var(--ink-primary);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 1.35rem;
+  animation: heroMetaRise 720ms var(--ease-editorial) 160ms both;
+}
+
+.hero__cta-primary {
+  min-height: 46px;
+  padding: 0.68rem 1.42rem;
+}
+
+.hero__cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+  opacity: 0.88;
+  transition:
+    color var(--duration-fast) var(--ease-aperture),
+    opacity var(--duration-fast) var(--ease-aperture);
+}
+
+.hero__cta-secondary-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--rule-strong);
+  transition: border-color var(--duration-fast) var(--ease-aperture);
+}
+
+.hero__cta-secondary:hover {
+  color: var(--accent-sienna-deep);
+  opacity: 1;
+}
+
+.hero__cta-secondary:hover .hero__cta-secondary-text {
+  border-bottom-color: var(--accent-sienna-deep);
+}
+
+.hero__cta-label-desktop {
+  display: none;
+}
+
+.hero__cta-label-mobile {
+  display: inline;
+}
+
+.hero__cta-secondary .hero__arrow-down {
+  display: inline-block;
+  transition: transform var(--duration-fast) var(--ease-aperture);
+}
+
+.hero__cta-secondary:hover .hero__arrow-down {
+  transform: translateY(3px);
+}
+
+@media (max-width: 360px) {
+  .hero__masthead {
+    font-size: clamp(3.15rem, 18.5vw, 4.4rem);
+  }
+
+  .hero__cta-primary {
+    padding: 0.62rem 1.05rem;
+  }
+}
+
+/* ==========================================================================
+   Desktop Editorial Magazine-Cover Composition (>= 768px)
+   Zoomed-out landscape balance so pastel sky, ocean horizon, and full
+   terracotta gown breathe cleanly across 1280px, 1440px, 1920px, and 2560px.
+   Commanding serif masthead occupies the open left sky without overlapping hair.
+   ========================================================================== */
+
+@media (min-width: 768px) {
+  .hero {
+    min-height: 680px;
+    max-height: 980px;
+  }
+
+  .hero__media {
+    object-position: 58% 20%;
+  }
+
+  .hero__veil {
+    background:
+      linear-gradient(
+        to right,
+        rgba(246, 241, 234, 0.36) 0%,
+        rgba(246, 241, 234, 0.16) 36%,
+        rgba(246, 241, 234, 0) 54%
+      ),
+      linear-gradient(
+        to top,
+        rgba(246, 241, 234, 0.46) 0%,
+        rgba(246, 241, 234, 0.12) 22%,
+        rgba(246, 241, 234, 0) 40%
+      );
+  }
+
+  .hero__content {
+    justify-content: space-between;
+    padding-top: calc(var(--header-height-desktop) + clamp(36px, 8vh, 88px));
+    padding-bottom: clamp(44px, 6.2vh, 72px);
+  }
+
+  .hero__masthead-wrap {
+    max-inline-size: min(49vw, 680px);
+  }
+
+  .hero__kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-sienna);
+    margin-bottom: 0.35rem;
+  }
+
+  .hero__kicker::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 1px;
+    background-color: var(--accent-sienna);
+  }
+
+  .hero__masthead {
+    font-size: clamp(4.6rem, 8.6vw, 8.8rem);
+    line-height: 0.87;
+    letter-spacing: 0.025em;
+  }
+
+  .hero__word--last {
+    padding-left: 0.12em;
+  }
+
+  .hero__anchor {
+    max-inline-size: min(46vw, 540px);
+    gap: 1.25rem;
+  }
+
+  .hero__eyebrow {
+    display: none;
+  }
+
+  .hero__tagline {
+    font-size: clamp(1.65rem, 2.35vw, 2.25rem);
+    letter-spacing: -0.005em;
+  }
+
+  .hero__cta-label-desktop {
+    display: inline;
+  }
+
+  .hero__cta-label-mobile {
+    display: none;
+  }
+
+  .hero__cta-secondary {
+    font-size: var(--text-micro);
+    letter-spacing: 0.16em;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero__media {
+    object-position: 56% 18%;
+  }
+
+  .hero__masthead {
+    font-size: clamp(6.5rem, 10.2vw, 10.6rem);
+  }
+}
+
+@media (min-width: 1720px) {
+  .hero {
+    max-height: 1120px;
+  }
+
+  .hero__media {
+    object-position: 56% 42%;
+  }
+
+  .hero__masthead-wrap {
+    max-inline-size: min(48vw, 880px);
+  }
+
+  .hero__masthead {
+    font-size: clamp(8.4rem, 7.2vw, 11.4rem);
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__media,
+  .hero__masthead-rise,
+  .hero__meta,
+  .hero__actions {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero__layer,
+  .hero__masthead-wrap,
+  .hero__anchor {
+    transform: none !important;
+    opacity: 1 !important;
+    will-change: auto;
+  }
+}

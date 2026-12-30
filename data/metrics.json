@@ -1,0 +1,92 @@
+{
+  "updatedLabel": "December 27, 2026",
+  "auditDate": "2026-12-27",
+  "combinedMonthlyViews": "798K+",
+  "combinedMonthlyViewsNote": "341,729 TikTok views (28d, Nov 22 to Dec 19, 2026) + 456,327 Instagram views (30d to Dec 9, 2026)",
+  "definitions": {
+    "views": "Total video plays logged during each platform's distinct reporting window: TikTok 28d (Nov 22 to Dec 19, 2026), Instagram 30d (to Dec 9, 2026), and Instagram 90d (to Dec 10, 2026).",
+    "nonFollowerViewsShare": "76.9% is the share of Instagram views from non-followers over the 30 days to Dec 9, 2026 (out of 456,327 total views). It is distinct from unique accounts reached.",
+    "uniqueReach": "Deduplicated individual Instagram accounts reached during the 30 days to Dec 9, 2026 (222,387 unique accounts).",
+    "engagementRate": "TikTok ER = (likes + comments + shares) / views over Nov 22 to Dec 19, 2026 (30,339 / 341,729 = 8.9%); Instagram ER = total interactions / views over the stated window."
+  },
+  "tiktok": {
+    "handle": "@gabbiodum",
+    "followers": "27.9K",
+    "followersExact": "27.9K",
+    "followersDate": "Dec 27, 2026",
+    "views28d": "341.7K",
+    "views28dExact": "341,729",
+    "engagementRate": "8.9%",
+    "likesTotal": "1.9M",
+    "yearViews": "5.1M",
+    "yearViewsExact": "5,096,882",
+    "yearVideos": "503",
+    "window": "Nov 22 to Dec 19, 2026"
+  },
+  "instagram": {
+    "handle": "@gabbiodum",
+    "followers": "7.6K",
+    "followersExact": "7,647",
+    "followersDate": "Dec 27, 2026",
+    "views30d": "456.3K",
+    "views30dExact": "456,327",
+    "accountsReached30d": "222,387",
+    "views90d": "1.85M",
+    "views90dExact": "1,845,093",
+    "nonFollowerReach": "76.9%",
+    "nonFollowerViewsShare": "76.9%",
+    "engagement30d": "5.9%",
+    "engagement90d": "7.5%",
+    "window": "30d to Dec 9, 2026 (456,327 views; 76.9% from non-followers; 222,387 unique accounts reached); 90d to Dec 10, 2026"
+  },
+  "facebook": {
+    "followers": "3.4K",
+    "followersExact": "3,443",
+    "followersDate": "Nov 29, 2026"
+  },
+  "photoIg": {
+    "handle": "@gabbiodumphoto",
+    "followers": "1.4K",
+    "followersExact": "1,379",
+    "followersDate": "Dec 27, 2026"
+  },
+  "demographics": {
+    "womenPct": 68,
+    "womenLabel": "68%",
+    "usPct": 70.7,
+    "usLabel": "70.7%",
+    "igNonFollowerPct": 76.9,
+    "igNonFollowerLabel": "76.9%",
+    "coreAge": "25 to 44",
+    "verifiedDate": "Dec 9, 2026"
+  },
+  "interests": [
+    "Family Travel & Central Florida Parks",
+    "Effortless Women's Style",
+    "Everyday Beauty",
+    "Home & Holiday Hosting",
+    "Natural-Light Photography"
+  ],
+  "topContent": [
+    {
+      "title": "Grinch at Universal (All-Time Top)",
+      "metric": "1.4M plays · 305.1K likes"
+    },
+    {
+      "title": "Tron Lightcycle Run (Nov 2026)",
+      "metric": "380.6K views · 66K likes"
+    },
+    {
+      "title": "Disney Fall Finds (Aug 2026)",
+      "metric": "317K views · 12.9K shares"
+    },
+    {
+      "title": "Cider x Harry Potter (Dec 2026)",
+      "metric": "30.5K IG (11.8% ER) · 45.6K TikTok"
+    },
+    {
+      "title": "Animal Kingdom Holiday (Nov 2026)",
+      "metric": "15.3K views · 12.3% ER"
+    }
+  ]
+}

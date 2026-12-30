@@ -1,0 +1,72 @@
+{
+  "brandName": "Gabbi Odum Creative",
+  "founder": "Gabbi Odum",
+  "tagline": "Real life, beautifully told.",
+  "location": "Central Florida",
+  "locationDetail": "Haines City & Central Florida",
+  "domain": "https://gabbiodumcreative.com",
+  "email": "gabbiodumcollabs@gmail.com",
+  "socials": {
+    "tiktok": {
+      "handle": "@gabbiodum",
+      "url": "https://www.tiktok.com/@gabbiodum"
+    },
+    "instagram": {
+      "handle": "@gabbiodum",
+      "url": "https://www.instagram.com/gabbiodum/"
+    },
+    "instagramPhoto": {
+      "handle": "@gabbiodumphoto",
+      "url": "https://www.instagram.com/gabbiodumphoto/"
+    },
+    "youtube": {
+      "handle": "@gabbiodum",
+      "url": "https://www.youtube.com/@gabbiodum"
+    },
+    "pinterest": {
+      "handle": "@gabbiodumcreative",
+      "url": "https://www.pinterest.com/gabbiodumcreative/"
+    },
+    "facebook": {
+      "handle": "Gabbi Odum",
+      "url": "https://www.facebook.com/profile.php?id=61592780333835"
+    },
+    "ltk": {
+      "handle": "Gabbi_Odum",
+      "label": "Shop My Looks",
+      "url": "https://www.shopltk.com/explore/Gabbi_Odum?tab=posts"
+    },
+    "pixieset": {
+      "handle": "Gabbi Odum Photography",
+      "url": "https://gabbiodumphotography.mypixieset.com/"
+    }
+  },
+  "integrations": {
+    "gtmContainerId": "GTM-NXXB325P",
+    "authorizedProductionHosts": [
+      "gabbiodumcreative.com",
+      "www.gabbiodumcreative.com"
+    ],
+    "pinterestVerify": "ff6b31aee7f216d0413ee806e134cad0",
+    "rateCardEndpoint": "https://script.google.com/macros/s/AKfycbyBX3YS7ocqVrOk_DHtg7j2haibLMr2nNl6z2lwobw2OW7cBLrf5p49HidomMue_wB3Jw/exec",
+    "newsletterEndpoint": "https://script.google.com/macros/s/AKfycbxJKa1021e7_HJ5T0KbM6liMn3u3ceD2DOe2X4KactmJvXkrzyDfMLJVmNXy9MKdbnR/exec",
+    "mediaKitPdfPath": "documents/media-kit.pdf",
+    "interactiveMediaKitPath": "media-kit.html"
+  },
+  "metricsSummary": {
+    "updatedLabel": "December 27, 2026",
+    "combinedViews": "798K+",
+    "combinedViewsNote": "341,729 TikTok views (Nov 22 to Dec 19, 2026) + 456,327 Instagram views (30 days to Dec 9, 2026)",
+    "instagramDiscoveryLabel": "Instagram Discovery",
+    "instagramNonFollowerViewsShare": "76.9%",
+    "instagramNonFollowerViewsNote": "Share of Instagram views from non-followers, 30 days to Dec 9, 2026, out of 456,327 total views (distinct from 222,387 unique accounts reached)"
+  },
+  "latestNewsletter": {
+    "issueNumber": 1,
+    "title": "The First One",
+    "date": "December 11, 2026",
+    "url": "newsletter-issue-1.html"
+  },
+  "disneyDisclosure": "I cover Disney, Universal, SeaWorld, and LEGOLAND independently unless a post is marked hosted or sponsored. I am not an official partner of Disney, Universal, SeaWorld, or LEGOLAND.",
+  "disclosure": "I cover Disney, Universal, SeaWorld, and LEGOLAND independently unless a post is marked hosted or sponsored. I am not an official partner of Disney, Universal, SeaWorld, or LEGOLAND."
+}
