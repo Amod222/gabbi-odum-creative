@@ -1,33 +1,129 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page not found | Gabbi Odum Creative</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.svg?v=go20261223" type="image/svg+xml">
-<link rel="icon" href="/assets/icon-192.png?v=go20261223" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=go20261223">
-<style>
-body{margin:0;min-height:100svh;display:grid;place-items:center;background:#fffaf6;color:#4a2e2a;font-family:Jost,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
-main{max-width:560px}
-p.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:#96485a}
-h1{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,8vw,4rem);margin:.2em 0}
-a{display:inline-block;margin:8px;padding:12px 22px;border:1px solid #96485a;border-radius:999px;color:#96485a;text-decoration:none;font-weight:600}
-a.primary{background:#96485a;color:#fffaf6}
-a:focus-visible{outline:3px solid #96485a;outline-offset:3px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | Gabbi Odum Creative</title>
+  <meta name="description" content="This page could not be found on Gabbi Odum Creative. Explore selected commercial campaigns, editorial photography, or the social links hub.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#F6F1EA">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <style>
+    .error-stage {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: calc(var(--header-height-desktop) + 2rem) 0 4rem;
+      background-color: var(--surface-parchment);
+    }
+
+    .error-footer {
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--rule-subtle);
+      background-color: var(--surface-dune);
+      font-size: var(--text-body-sm);
+      color: var(--ink-muted);
+    }
+
+    .error-footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+    }
+
+    .error-sheet {
+      max-inline-size: 42rem;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-5);
+      padding-top: var(--space-6);
+      border-top: 1px solid var(--rule-strong);
+    }
+
+    .error-title {
+      font-family: var(--font-display);
+      font-size: var(--text-h1-subpage);
+      font-weight: 300;
+      line-height: 0.96;
+      color: var(--ink-primary);
+    }
+
+    .error-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-4) var(--space-6);
+      padding-top: var(--space-3);
+    }
+  </style>
 </head>
 <body>
-<main>
-<p class="eyebrow">Gabbi Odum Creative</p>
-<h1>This page wandered off.</h1>
-<p>The link may be old, or the page may have moved. Start here instead.</p>
-<nav aria-label="Helpful links">
-<a class="primary" href="/">Home</a>
-<a href="/portfolio.html">Portfolio</a>
-<a href="/#contact">Work with me</a>
-</nav>
-</main>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header is-scrolled">
+    <div class="container site-header__inner">
+      <a class="site-wordmark" href="index.html" aria-label="Gabbi Odum Creative home"><span class="wordmark__first">gabbi</span><span class="wordmark__second">odum.</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="portfolio.html">Work</a></li>
+          <li><a class="site-nav__link" href="photography.html">Photography</a></li>
+          <li><a class="site-nav__link" href="media-kit.html">Media Kit</a></li>
+          <li><a class="site-nav__link" href="newsletter.html">The Letter</a></li>
+          <li><a class="site-nav__link" href="links.html">Links</a></li>
+        </ul>
+        <a class="btn-architectural site-nav__cta" href="rate-card.html">Inquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="error-stage">
+    <div class="container">
+      <div class="error-sheet">
+        <p class="chapter-index">404 / Archive Notice</p>
+        <h1 class="error-title">This page has stepped out of frame.</h1>
+        <p class="editorial-copy">
+          The address you followed may have moved or no longer exists. Return to the flagship studio cover, explore selected commercial campaigns, or head straight to the social links hub.
+        </p>
+        <div class="error-actions">
+          <a class="btn-espresso" href="index.html">
+            <span>Return Home</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="link-editorial" href="portfolio.html">
+            <span>Selected Work</span>
+            <span class="link-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="link-editorial" href="photography.html">
+            <span>Photography</span>
+            <span class="link-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="link-editorial" href="links.html">
+            <span>Links Hub</span>
+            <span class="link-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="error-footer">
+    <div class="container error-footer__inner">
+      <p>&copy; 2026 Gabbi Odum Creative &middot; Central Florida</p>
+      <a class="link-editorial" href="mailto:gabbiodumcollabs@gmail.com">gabbiodumcollabs@gmail.com</a>
+    </div>
+  </footer>
 </body>
 </html>
